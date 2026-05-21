@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - DJ Connect</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>DJ Connect</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="djs.html">DJs</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="topo-djs">
+            <h2>Entre em Contato</h2>
+            <p>Fale com a nossa equipe para tirar dúvidas ou solicitar suporte.</p>
+        </section>
+
+        <!-- Seção de duas colunas: Formulário de um lado, Tabela/Informações do outro -->
+        <section class="secao-contato">
+            
+            <!-- Formulário Completo -->
+            <div class="coluna-formulario">
+                <form action="obrigado.html" method="GET" class="formulario-contato">
+                    <div class="campo">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="assunto">Assunto:</label>
+                        <select id="assunto" name="assunto" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="orcamento">Solicitar Orçamento</option>
+                            <option value="cadastro">Cadastro de DJ</option>
+                            <option value="suporte">Suporte Técnico</option>
+                            <option value="outros">Outros Assuntos</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="6" placeholder="Digite sua mensagem aqui..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="botao">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <!-- Tabela de Informações e Ícones Font Awesome -->
+            <div class="coluna-info">
+                <h3>Informações de Atendimento</h3>
+                <p class="info-descricao">Confira abaixo nossos horários de funcionamento e canais de atendimento direto.</p>
+                
+                <!-- Tabela de Informações -->
+                <table class="tabela-horarios">
+                    <thead>
+                        <tr>
+                            <th>Dias da Semana</th>
+                            <th>Horário de Funcionamento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Segunda a Sexta</td>
+                            <td>09:00 às 19:00</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado</td>
+                            <td>10:00 às 14:00</td>
+                        </tr>
+                        <tr>
+                            <td>Domingos e Feriados</td>
+                            <td>Fechado (Plantão Emergencial)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Blocos de contato com Ícones Font Awesome -->
+                <div class="contatos-diretos">
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Telefone comercial</h4>
+                            <p>(11) 4003-0000</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>E-mail de suporte</h4>
+                            <p>suporte@djconnect.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Escritório Central</h4>
+                            <p>Rua General Osório, 2642 - Blumenau, SC</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-conteudo">
+            <p>2026 - DJ Connect</p>
+            <div class="redes">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
